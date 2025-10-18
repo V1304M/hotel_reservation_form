@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Reservasi Hotel</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background"></div>
+    <div class="container">
+      <h1>Reservasi Hotel</h1>
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="name">Nama Lengkap</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Masukkan nama lengkap"
+            required="required"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Alamat Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="contoh@email.com"
+            required="required"
+          />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group half">
+            <label for="checkin">Check-In</label>
+            <input
+              type="date"
+              id="checkin"
+              name="checkin"
+              required="required"
+            />
+          </div>
+          <div class="form-group half">
+            <label for="checkout">Check-Out</label>
+            <input
+              type="date"
+              id="checkout"
+              name="checkout"
+              required="required"
+            />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group half">
+            <label for="guests">Jumlah Tamu</label>
+            <input
+              type="number"
+              id="guests"
+              name="guests"
+              min="1"
+              max="10"
+              required="required"
+            />
+          </div>
+          <div class="form-group half">
+            <label for="room">Tipe Kamar</label>
+            <select id="room" name="room">
+              <option value="standard">Standard</option>
+              <option value="deluxe">Deluxe</option>
+              <option value="suite">Suite</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="requests">Permintaan Khusus</label>
+          <textarea
+            id="requests"
+            name="requests"
+            rows="3"
+            placeholder="Contoh: dekat kolam renang, extra bed"
+          ></textarea>
+        </div>
+
+        <button type="submit">Kirim Reservasi</button>
+      </form>
+    </div>
+  </body>
+</html>
